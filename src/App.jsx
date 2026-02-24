@@ -16,14 +16,6 @@ import Step from "@mui/material/Step";
 import StepLabel from "@mui/material/StepLabel";
 import Box from "@mui/material/Box";
 
-import question1 from "./assets/question 1.wav";
-import question2 from "./assets/question 2.wav";
-import question3 from "./assets/question 3.wav";
-import question4 from "./assets/question 4.wav";
-import question5 from "./assets/question 5.wav";
-import question6 from "./assets/question 6.wav";
-import question7 from "./assets/question 7.wav";
-import question8 from "./assets/question 8.wav";
 
 // فیک Voice Frequency
 function VoiceFrequencyFake({ active }) {
@@ -256,42 +248,42 @@ function App() {
   const [questions, setQuestions] = useState([
     {
       text: "یک موقعیتی را تعریف کن که در آن در یک موضوع مهم شکست خوردی. آن لحظه چه احساسی داشتی و بعد از آن چه واکنشی نشان دادی؟",
-      audio: question1,
+      audio: "test",
       answer: "",
     },
     {
       text: "وقتی قبل از یک اتفاق مهم (مثل امتحان یا ارائه) دچار استرس می‌شوی، معمولاً چه افکاری به ذهنت می‌آید و چگونه با آن استرس برخورد می‌کنی؟",
-      audio: question2,
+      audio: "test",
       answer: "",
     },
     {
       text: "در موقعیت‌های اجتماعی خودت را چگونه توصیف می‌کنی؟ آیا با اعتماد به نفس نظرت را بیان می‌کنی؟ چرا؟",
-      audio: question3,
+      audio: "test",
       answer: "",
     },
     {
       text: "وقتی مسیر رسیدن به هدفت سخت می‌شود، چه چیزی باعث می‌شود ادامه بدهی یا برعکس، دست بکشی؟",
-      audio: question4,
+      audio: "test",
       answer: "",
     },
     {
       text: "وقتی باید یک تصمیم مهم بگیری، معمولاً چگونه تصمیم می‌گیری؟ بیشتر بر اساس منطق؟ احساس؟ یا نظر دیگران؟ توضیح بده چرا.",
-      audio: question5,
+      audio: "test",
       answer: "",
     },
     {
       text: "وقتی چند مسئولیت هم‌زمان داری و زمان کم است، معمولاً چه رفتاری از خودت نشان می‌دهی؟",
-      audio: question6,
+      audio: "test",
       answer: "",
     },
     {
       text: "وقتی کسی از تو انتقاد می‌کند، اولین واکنش درونی و بیرونی‌ات چیست؟ معمولاً چه احساسی داری و چه کاری انجام می‌دهی؟",
-      audio: question7,
+      audio: "test",
       answer: "",
     },
     {
       text: "خودت را پنج سال آینده چگونه می‌بینی و دوست داری چه ویژگی‌هایی در شخصیتت قوی‌تر شود؟",
-      audio: question8,
+      audio: "test",
       answer: "",
     },
   ]);
