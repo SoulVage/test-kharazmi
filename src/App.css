@@ -1,0 +1,17 @@
+@font-face {
+    font-family: "Yekan Bakh";
+    src: url("./assets/Yekan Bakh Regular.ttf");
+  }
+  * {
+    font-family: "Yekan Bakh" !important;
+  }
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f7f7f7;
+}
+#container {
+    direction: rtl;
+}
